@@ -7,4 +7,4 @@ https://github.com/a0598611214-hub/ertv-download/raw/main/ERTV.apk
 
 **كود Downloader (التلفزيون):** `4165728`
 
-الإصدار الحالي: 2.0.14
+الإصدار الحالي: 3.0.0 (الأصلي)
